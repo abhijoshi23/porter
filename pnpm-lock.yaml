@@ -341,8 +341,8 @@ importers:
         specifier: 6.2.14
         version: 6.2.14
       lru-cache:
-        specifier: 11.5.3
-        version: 11.5.3
+        specifier: 11.5.4
+        version: 11.5.4
       pino:
         specifier: 10.4.0
         version: 10.4.0
@@ -1564,8 +1564,8 @@ packages:
     resolution: {integrity: sha512-iPZK6eYjbxRu3uB4/WZ3EsEIMJFMqAoopl3R+zuq0UjcAm/MO6KCweDgPfP3elTztoKP3KtnVHxTn2NHBSDVUw==}
     engines: {node: '>=10'}
 
-  lru-cache@11.5.3:
-    resolution: {integrity: sha512-U4N8FgzmWxc8k1VH8Kr6lQg18U7Fjvby6wXHVRX/ZZ7IwWbRMgrRbP0Wrb5q5NVinryp4SQampHKdvtecItxUg==}
+  lru-cache@11.5.4:
+    resolution: {integrity: sha512-B8nJCTi8JuSaDBg0tBdnImV6j5O2CXaqKfdj24ZTCFbyivN8KZ2Z+RL3aHjwJAfLutD9cNnObG4SIgW4gMufiw==}
     engines: {node: 20 || >=22}
 
   magic-string@1.4.5:
@@ -2976,7 +2976,7 @@ snapshots:
     dependencies:
       p-locate: 5.0.0
 
-  lru-cache@11.5.3: {}
+  lru-cache@11.5.4: {}
 
   magic-string@1.4.5:
     dependencies:
