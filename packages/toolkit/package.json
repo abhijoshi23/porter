@@ -35,7 +35,7 @@
     "@modelcontextprotocol/node": "2.1.2",
     "@modelcontextprotocol/server": "2.4.0",
     "jose": "6.2.14",
-    "lru-cache": "11.5.3",
+    "lru-cache": "11.5.4",
     "pino": "10.4.0",
     "zod": "4.6.7"
   }
