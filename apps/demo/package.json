@@ -18,7 +18,7 @@
     "@abhijoshi23/porter-toolkit": "workspace:*"
   },
   "devDependencies": {
-    "@modelcontextprotocol/client": "2.4.0",
+    "@modelcontextprotocol/client": "2.5.0",
     "jose": "6.2.14",
     "wrangler": "4.156.0"
   }
